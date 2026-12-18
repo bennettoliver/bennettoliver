@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ben's Workbench
 
-<!--
-**bennettoliver/bennettoliver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Tech, hands-on — real costs, real tests, no hype.
 
-Here are some ideas to get you started:
+Hands-on AI cost audits, model comparisons and tools, tested on the bench — not read off a press release.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: [benbench.com](https://benbench.com)
+- YouTube: [@BensWorkbench](https://www.youtube.com/@BensWorkbench)
+- X: [@BensWorkbench](https://x.com/BensWorkbench)
+
+## Projects
+
+- [gemini-suite-dashboard](https://github.com/bennettoliver/gemini-suite-dashboard) — a lightweight, read-only Chrome Side Panel extension for Google AI Pro / Ultra suite apps and quota telemetry.
